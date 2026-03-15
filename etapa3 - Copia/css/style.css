@@ -1,0 +1,154 @@
+/* RESET */
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f3efe8;
+}
+
+/* MENU */
+
+header{
+    background:#c89b2e;
+    padding:15px;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:80px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    font-size:18px;
+}
+
+/* TITULOS */
+
+.titulo{
+    text-align:center;
+    margin:40px;
+}
+
+.titulo h1{
+    font-size:40px;
+    color:#444;
+}
+
+.titulo span{
+    color:#a33a2c;
+}
+
+/* CARDAPIO */
+
+.cardapio{
+    width:70%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.item{
+    display:flex;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.1);
+    overflow:hidden;
+}
+
+.item img{
+    width:120px;
+    height:120px;
+    object-fit:cover;
+}
+
+.info{
+    padding:10px;
+}
+
+.info h3{
+    margin:0;
+    color:#c0392b;
+}
+
+.preco{
+    margin-top:10px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.valor{
+    color:#e67e22;
+    font-weight:bold;
+}
+
+.botao{
+    background:#e74c3c;
+    color:white;
+    padding:6px 10px;
+    border-radius:5px;
+}
+
+/* AVALIAÇÕES */
+
+.container{
+    width:80%;
+    margin:auto;
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:25px;
+}
+
+.card{
+    background:#fff;
+    border-radius:12px;
+    padding:20px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.topo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.topo img{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+}
+
+.estrelas{
+    color:orange;
+}
+
+/* SUPORTE */
+
+.suporte{
+    text-align:center;
+    margin-top:80px;
+}
+
+.contato{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+    margin:20px;
+    font-size:20px;
+}
+
+.icone{
+    background:#b22222;
+    color:white;
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
